@@ -1,0 +1,322 @@
+<!doctype html>
+<html lang="es-UY">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Valen Accesorios · Grabados a láser y regalos personalizados</title>
+  <meta name="description" content="Mates, cadenitas, llaveros y accesorios grabados a láser en Montevideo. Escribí tu frase con una de nuestras 13 letras o subí tu imagen, mirá cómo queda y mandale el diseño a Valen por WhatsApp.">
+  <meta name="theme-color" content="#FCE4EC">
+  <meta property="og:title" content="Valen Accesorios · Regalos que cuentan tu historia">
+  <meta property="og:description" content="Diseñá tu grabado, mirá cómo queda en la pieza y mandáselo a Valen por WhatsApp.">
+  <meta property="og:image" content="assets/fotos/hero-virola.webp">
+  <link rel="icon" href="assets/marca/logo-instagram-150.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT@0,9..144,300..800,100;1,9..144,300..800,100&family=Figtree:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="preload" href="assets/letras/GreatVibes-Regular.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="preload" as="image" href="assets/fotos/hero-virola.webp">
+</head>
+<body>
+  <a class="saltar" href="#probar">Saltar al personalizador</a>
+
+  <header class="cabecera" id="arriba">
+    <div class="cabecera__in">
+      <a class="marca" href="#arriba" aria-label="Valen Accesorios, inicio">
+        <img class="marca__logo" data-logo src="assets/marca/logo-instagram-150.jpg" alt="" width="44" height="44">
+        <span class="marca__nombre">Valen <em>Accesorios</em></span>
+      </a>
+      <nav class="nav" aria-label="Secciones">
+        <a href="#letras">Letras</a>
+        <a href="#productos">Productos</a>
+        <a href="#trabajos">Trabajos</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+      <a class="btn btn--primario btn--chico" href="#probar">Probá tu grabado</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- INICIO -->
+    <section class="hero" aria-labelledby="hero-titulo">
+      <div class="hero__fondo" aria-hidden="true"><span></span><span></span><span></span></div>
+      <div class="hero__texto">
+        <p class="sobretitulo" data-lema>Regalos que cuentan tu historia</p>
+        <h1 id="hero-titulo" class="hero__titulo">Lo que querés decir, <span class="script">grabado</span> para siempre.</h1>
+        <p class="hero__bajada">Mates, cadenitas, llaveros y más, grabados a láser en Montevideo. Escribí tu frase con una de nuestras <strong>13 letras</strong> o subí tu imagen, mirá cómo queda y mandale el diseño a Valen por WhatsApp.</p>
+        <div class="hero__acciones">
+          <a class="btn btn--primario btn--grande" href="#probar">Probá tu grabado</a>
+          <a class="btn btn--secundario btn--grande" href="#productos">Ver productos</a>
+        </div>
+        <ul class="sellos" data-servicios aria-label="Servicios"></ul>
+      </div>
+      <figure class="hero__foto">
+        <div class="hero__marco">
+          <img data-hero src="assets/fotos/hero-virola.webp" alt="" width="640" height="800" fetchpriority="high">
+        </div>
+        <div class="polaroid polaroid--a" aria-hidden="true"><img src="assets/fotos/trabajo-chapa-foto.webp" alt="" loading="lazy" width="200" height="250"></div>
+        <div class="polaroid polaroid--b" aria-hidden="true"><img src="assets/fotos/trabajo-anillo-iniciales.webp" alt="" loading="lazy" width="200" height="250"></div>
+        <svg class="sticker" viewBox="0 0 120 120" aria-hidden="true">
+          <defs><path id="circulo" d="M60 60m-44 0a44 44 0 1 1 88 0a44 44 0 1 1-88 0"/></defs>
+          <circle cx="60" cy="60" r="58"/>
+          <text><textPath href="#circulo">grabado a láser · hecho con amor · </textPath></text>
+          <path class="sticker__corazon" d="M60 74c-9-6-15-11-15-18a7 7 0 0 1 15-3 7 7 0 0 1 15 3c0 7-6 12-15 18z"/>
+        </svg>
+        <figcaption>Virola de acero grabada · trabajo real de <span data-usuario>@valenaccesorioss</span></figcaption>
+      </figure>
+    </section>
+
+    <!-- CINTA DE TRABAJOS -->
+    <section class="cinta" aria-label="Algunos trabajos de Valen">
+      <div class="cinta__pista" id="cinta"></div>
+    </section>
+
+    <!-- PERSONALIZADOR -->
+    <section class="editor" id="probar" aria-labelledby="editor-titulo">
+      <div class="seccion__cabeza seccion__cabeza--centro">
+        <p class="sobretitulo">Personalizador</p>
+        <h2 id="editor-titulo" class="titulo-seccion">Probá tu <span class="script">grabado</span></h2>
+        <ol class="como" aria-label="Cómo funciona">
+          <li><span>1</span>Elegí la pieza</li>
+          <li><span>2</span>Escribí o subí tu diseño</li>
+          <li><span>3</span>Mandáselo a Valen</li>
+        </ol>
+      </div>
+
+      <div class="recibido" id="recibido" hidden>
+        <p class="recibido__titulo"><span aria-hidden="true">💌</span> Diseño recibido</p>
+        <p id="recibido-detalle"></p>
+        <div class="recibido__acciones">
+          <button type="button" class="btn btn--primario" id="r-svg">Descargar SVG para grabar</button>
+          <button type="button" class="btn btn--secundario" id="r-png">Descargar vista previa</button>
+        </div>
+      </div>
+
+      <div class="editor__grid">
+        <div class="editor__escena" id="escena">
+          <div class="escenario" id="escenario">
+            <canvas id="lienzo" class="escenario__lienzo" tabindex="0" role="img"
+              aria-label="Vista previa del grabado. Con un diseño cargado: arrastrá para mover, pellizcá o usá la rueda para cambiar el tamaño. Con el teclado: flechas para mover, más y menos para el tamaño, Q y E para rotar, 0 para restablecer."></canvas>
+            <canvas id="guias" class="escenario__guias" aria-hidden="true"></canvas>
+            <span class="escenario__demo" id="etiqueta-demo" hidden>Muestra demo</span>
+            <span class="escenario__capa" id="etiqueta-capa" hidden></span>
+            <div class="escenario__vacio" id="escena-vacia">
+              <p>Escribí un texto o subí una imagen: va dentro de la línea punteada</p>
+            </div>
+            <div class="escenario__soltar" id="soltar-aqui" hidden><p>Soltá la imagen acá</p></div>
+          </div>
+          <p class="nota-previa">Vista previa orientativa. Confirmamos el acabado y el precio por WhatsApp.</p>
+        </div>
+
+        <div class="editor__panel">
+          <!-- 1 -->
+          <fieldset class="paso" id="paso-pieza">
+            <legend class="paso__titulo"><span class="paso__num">1</span>Elegí la pieza</legend>
+            <div class="piezas" id="piezas" role="radiogroup" aria-label="Pieza"></div>
+            <div class="campo campo--variante" id="campo-variante" hidden>
+              <label for="variante">Variante</label>
+              <select id="variante"></select>
+            </div>
+          </fieldset>
+
+          <!-- 2 -->
+          <section class="paso" id="paso-diseno" aria-labelledby="t-diseno">
+            <h3 class="paso__titulo" id="t-diseno"><span class="paso__num">2</span>Tu diseño</h3>
+            <div class="pestanas" role="tablist" aria-label="Qué querés grabar">
+              <button type="button" role="tab" id="tab-texto" aria-controls="panel-texto" aria-selected="true" data-capa="texto">
+                <span class="pestanas__icono" aria-hidden="true">Aa</span> Texto <span class="pestanas__ok" data-ok="texto" hidden>✓</span>
+              </button>
+              <button type="button" role="tab" id="tab-imagen" aria-controls="panel-imagen" aria-selected="false" data-capa="imagen" tabindex="-1">
+                <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M4 6.5A2.5 2.5 0 0 1 6.5 4h11A2.5 2.5 0 0 1 20 6.5v11a2.5 2.5 0 0 1-2.5 2.5h-11A2.5 2.5 0 0 1 4 17.5zM4 16l4.5-4.5L13 16m-1.5-1.5L14 12l6 6M15 8.5h.01" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                Imagen <span class="pestanas__ok" data-ok="imagen" hidden>✓</span>
+              </button>
+            </div>
+
+            <div class="panel" id="panel-texto" role="tabpanel" aria-labelledby="tab-texto">
+              <div class="campo campo--texto">
+                <label for="texto">Escribí tu frase, nombre o fecha</label>
+                <div class="texto-caja">
+                  <textarea id="texto" rows="2" maxlength="90" placeholder="Ej.: Sofi ♥ 2026" autocomplete="off" spellcheck="false"></textarea>
+                  <button type="button" class="texto-corazon" id="b-corazon" aria-label="Agregar un corazón">♥</button>
+                </div>
+                <p class="campo__ayuda">Hasta 3 renglones. Enter para bajar de renglón.</p>
+              </div>
+              <div class="campo">
+                <p class="campo__etiqueta" id="et-letras">Elegí la letra <span class="campo__nota">(como en el menú de Valen, del 1 al 13)</span></p>
+                <div class="letras-mini" id="letras-mini" role="radiogroup" aria-labelledby="et-letras"></div>
+              </div>
+            </div>
+
+            <div class="panel" id="panel-imagen" role="tabpanel" aria-labelledby="tab-imagen" hidden>
+              <label class="soltar" id="zona-carga" for="archivo">
+                <input id="archivo" type="file" accept="image/png,image/jpeg,image/webp" class="visualmente-oculto">
+                <span class="soltar__icono" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 16V4m0 0-4.5 4.5M12 4l4.5 4.5M5 15v3.2A1.8 1.8 0 0 0 6.8 20h10.4a1.8 1.8 0 0 0 1.8-1.8V15" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </span>
+                <span class="soltar__texto"><strong>Elegí una imagen</strong> <span class="solo-escritorio">o arrastrala acá</span></span>
+                <span class="soltar__tipos">Foto, dibujo o logo · PNG, JPG o WebP</span>
+              </label>
+              <p class="archivo-actual" id="archivo-actual" hidden></p>
+              <div class="ejemplos" id="ejemplos"><span>¿Sin imagen a mano? Probá con:</span></div>
+            </div>
+            <p class="privacidad">
+              <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M7 10V7.5a5 5 0 0 1 10 0V10M6 10h12v10H6z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>
+              Tu foto se procesa en este dispositivo y no se sube a ningún lado hasta que decidas compartirla.
+            </p>
+          </section>
+
+          <!-- 3 -->
+          <section class="paso" id="paso-ajustes" aria-labelledby="t-ajustes" data-bloqueado="true">
+            <h3 class="paso__titulo" id="t-ajustes"><span class="paso__num">3</span>Ajustá <span class="paso__capa" id="ajustando"></span></h3>
+            <div class="controles">
+              <div class="control">
+                <label for="c-escala">Tamaño <output id="o-escala" for="c-escala">100%</output></label>
+                <input id="c-escala" type="range" min="10" max="300" step="1" value="100">
+              </div>
+              <div class="control">
+                <label for="c-rot">Rotación <output id="o-rot" for="c-rot">0°</output></label>
+                <input id="c-rot" type="range" min="-180" max="180" step="1" value="0">
+              </div>
+              <div class="solo-imagen" id="ajustes-imagen">
+                <div class="control">
+                  <label for="c-contraste">Contraste <output id="o-contraste" for="c-contraste">50</output></label>
+                  <input id="c-contraste" type="range" min="0" max="100" step="1" value="50">
+                </div>
+                <div class="control control--fila">
+                  <div class="segmentado" role="radiogroup" aria-label="Estilo del grabado de la imagen">
+                    <button type="button" role="radio" aria-checked="true" data-modo="foto">Foto</button>
+                    <button type="button" role="radio" aria-checked="false" data-modo="trazo">Trazo</button>
+                  </div>
+                  <label class="interruptor"><input type="checkbox" id="c-invertir"><span>Invertir</span></label>
+                </div>
+              </div>
+              <div class="control control--fila">
+                <button type="button" class="btn btn--fantasma" id="b-centrar">Centrar</button>
+                <button type="button" class="btn btn--fantasma" id="b-reset">Restablecer</button>
+              </div>
+              <p class="ayuda-gestos"><span class="solo-tactil">Arrastrá con un dedo para mover; con dos, pellizcá para el tamaño y girá para rotar.</span><span class="solo-escritorio">Arrastrá sobre la pieza para mover y usá la rueda para el tamaño. Con el teclado: flechas, + / −, Q / E y 0.</span></p>
+            </div>
+          </section>
+
+          <!-- 4 -->
+          <section class="paso paso--enviar" id="paso-consulta" aria-labelledby="t-consulta">
+            <h3 class="paso__titulo" id="t-consulta"><span class="paso__num">4</span>Mandale tu diseño a Valen</h3>
+            <p class="paso__ayuda" id="ayuda-envio">Le llega por WhatsApp con tu texto, la letra elegida y un enlace para ver el diseño tal cual lo armaste.</p>
+            <div class="acciones">
+              <a class="btn btn--whatsapp" id="b-consultar" href="#" target="_blank" rel="noopener">
+                <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.3-.4.8-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3Z"/></svg>
+                <span id="b-consultar-texto">Enviar diseño a Valen</span>
+              </a>
+              <button type="button" class="btn btn--secundario" id="b-compartir" hidden>
+                <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M12 15V4m0 0L8 8m4-4 4 4M6 12v6.5A1.5 1.5 0 0 0 7.5 20h9a1.5 1.5 0 0 0 1.5-1.5V12" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                Compartir las imágenes
+              </button>
+              <button type="button" class="btn btn--secundario" id="b-guardar">
+                <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M12 4v11m0 0 4.5-4.5M12 15l-4.5-4.5M5 19h14" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                Guardar previsualización
+              </button>
+              <button type="button" class="btn btn--secundario" id="b-svg">
+                <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M5 19 19 5M5 19h4M5 19v-4M15 5h4v4M9 9.5 6.5 7M17 14.5l-2.5-2.5" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                Archivo vectorial (SVG)
+              </button>
+              <button type="button" class="btn btn--fantasma" id="b-copiar">Copiar mensaje</button>
+              <a class="btn btn--fantasma" id="b-abrir-wa" href="#" target="_blank" rel="noopener" hidden>Abrir WhatsApp</a>
+            </div>
+            <details class="mensaje-previo">
+              <summary>Ver el mensaje que se prepara</summary>
+              <p id="mensaje-texto"></p>
+            </details>
+          </section>
+        </div>
+      </div>
+    </section>
+
+    <!-- LETRAS -->
+    <section class="letras" id="letras" aria-labelledby="letras-titulo">
+      <div class="letras__in">
+        <div class="seccion__cabeza seccion__cabeza--centro">
+          <p class="sobretitulo">Tipos de letra</p>
+          <h2 id="letras-titulo" class="titulo-seccion">¿Cuál te gusta <span class="script">más</span>?</h2>
+          <p class="seccion__bajada">Escribí un nombre y mirá cómo queda en cada una. Tocá la que te guste para usarla en tu grabado.</p>
+        </div>
+        <div class="letras__probar">
+          <label for="muestra-letras" class="visualmente-oculto">Texto de prueba</label>
+          <input id="muestra-letras" type="text" maxlength="24" value="Valen" autocomplete="off" spellcheck="false">
+        </div>
+        <ul class="letras__grilla" id="letras-grilla"></ul>
+        <p class="letras__nota">La vista previa usa letras muy parecidas a las de Valen; el grabado se hace con la tipografía original del número que elijas.</p>
+      </div>
+    </section>
+
+    <!-- PRODUCTOS -->
+    <section class="productos" id="productos" aria-labelledby="productos-titulo">
+      <div class="seccion__cabeza seccion__cabeza--fila">
+        <div>
+          <p class="sobretitulo">Catálogo</p>
+          <h2 id="productos-titulo" class="titulo-seccion">Productos para <span class="script">regalar</span></h2>
+        </div>
+        <div class="filtros" id="filtros" role="group" aria-label="Filtrar por categoría"></div>
+      </div>
+      <p class="aviso-precios" id="aviso-precios"></p>
+      <ul class="grilla-productos" id="grilla-productos" aria-live="polite"></ul>
+    </section>
+
+    <!-- TRABAJOS -->
+    <section class="trabajos" id="trabajos" aria-labelledby="trabajos-titulo">
+      <div class="seccion__cabeza seccion__cabeza--fila">
+        <div>
+          <p class="sobretitulo">Trabajos realizados</p>
+          <h2 id="trabajos-titulo" class="titulo-seccion">Cada pieza, una <span class="script">historia</span></h2>
+          <p class="seccion__bajada">Grabados que ya salieron del taller. Tocá una foto para verla en grande.</p>
+        </div>
+        <a class="btn btn--secundario" id="trabajos-ig" href="#" target="_blank" rel="noopener">Ver más en Instagram</a>
+      </div>
+      <ul class="galeria" id="galeria"></ul>
+    </section>
+
+    <!-- CONTACTO -->
+    <section class="contacto" id="contacto" aria-labelledby="contacto-titulo">
+      <div class="contacto__in">
+        <img class="contacto__logo" data-logo src="assets/marca/logo-instagram-150.jpg" alt="Logo de Valen Accesorios" width="120" height="120" loading="lazy">
+        <h2 id="contacto-titulo" class="titulo-seccion">¿Lo <span class="script">charlamos</span>?</h2>
+        <p class="contacto__texto">Pedidos y consultas por WhatsApp o mensaje directo en Instagram.</p>
+        <div class="contacto__acciones">
+          <a class="btn btn--whatsapp btn--grande" id="contacto-wa" href="#" target="_blank" rel="noopener">WhatsApp <span data-wa-visible></span></a>
+          <a class="btn btn--secundario btn--grande" id="contacto-ig" href="#" target="_blank" rel="noopener">Instagram <span data-usuario></span></a>
+        </div>
+        <ul class="sellos sellos--centro" data-servicios aria-label="Servicios"></ul>
+        <p class="pagos" id="pagos"></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="pie">
+    <p class="pie__frase" data-frase>Todo lo que hagas con amor será perfecto</p>
+    <p>© <span id="anio"></span> Valen Accesorios · Montevideo, Uruguay</p>
+  </footer>
+
+  <!-- Barra fija en celular -->
+  <div class="barra-movil" id="barra-movil" hidden>
+    <button type="button" class="btn btn--secundario" id="bm-guardar" aria-label="Guardar previsualización">
+      <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M12 4v11m0 0 4.5-4.5M12 15l-4.5-4.5M5 19h14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <span>Guardar</span>
+    </button>
+    <a class="btn btn--whatsapp" id="bm-consultar" href="#" target="_blank" rel="noopener">Enviar diseño a Valen</a>
+  </div>
+
+  <dialog class="visor" id="visor" aria-label="Foto ampliada">
+    <button type="button" class="visor__cerrar" id="visor-cerrar" aria-label="Cerrar">×</button>
+    <img id="visor-img" alt="">
+    <p id="visor-texto"></p>
+  </dialog>
+
+  <div class="aviso" id="aviso" role="status" aria-live="polite"></div>
+
+  <noscript><p class="sin-js">Activá JavaScript para usar el personalizador. Igual podés escribirnos por WhatsApp al 095 152 883.</p></noscript>
+
+  <script src="js/config.js"></script>
+  <script src="js/vendor/opentype.min.js"></script>
+  <script src="js/engraver.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

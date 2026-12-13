@@ -1,0 +1,12 @@
+{
+  "name": "valen-accesorios-web",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Web de Valen Accesorios: personalizador de grabado láser, catálogo y trabajos.",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=16"
+  }
+}
